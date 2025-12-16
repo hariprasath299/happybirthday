@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Harshana ✨</title>
+
+  <!-- Magical Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Uncial+Antiqua&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Cinzel', serif;
+      background:
+        radial-gradient(circle at top, rgba(255,215,150,0.25), rgba(0,0,0,0.97)),
+        url('https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #f5e9dc;
+      overflow-x: hidden;
+      cursor: none;
+    }
+
+    /* Wand cursor */
+    .wand {
+      position: fixed;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #ffd27d, transparent);
+      pointer-events: none;
+      box-shadow: 0 0 15px #ffd27d;
+      z-index: 2000;
+    }
+
+    .overlay {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    /* Scroll parchment */
+    .scroll {
+      max-width: 900px;
+      background: rgba(20, 12, 6, 0.92);
+      border-radius: 30px;
+      border: 2px solid rgba(255,215,120,0.45);
+      box-shadow: 0 0 60px rgba(255,215,120,0.45);
+      overflow: hidden;
+      animation: unfold 2.5s ease forwards;
+    }
+
+    @keyframes unfold {
+      from { transform: scaleY(0.1); opacity: 0; }
+      to { transform: scaleY(1); opacity: 1; }
+    }
+
+    .card {
+      padding: 65px;
+      position: relative;
+    }
+
+    h1 {
+      text-align: center;
+      font-family: 'Uncial Antiqua', cursive;
+      font-size: 3.8rem;
+      margin-bottom: 40px;
+    }
+
+    .gold-name span {
+  background: linear-gradient(90deg, #ffd700, #fff1a8, #ffd700);
+  background-size: 200% auto;
+
+  background-clip: text;              /* standard */
+  -webkit-background-clip: text;      /* Chrome/Safari */
+
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+
+  animation: goldShine 3s linear infinite;
+  text-shadow: 0 0 25px rgba(255, 215, 120, 0.9);
+}
+
+
+    @keyframes goldShine {
+      from { background-position: 0% center; }
+      to { background-position: 200% center; }
+    }
+
+    p {
+      font-size: 1.22rem;
+      line-height: 2.05;
+      white-space: pre-line;
+      color: #f0e6d2;
+    }
+
+    .signature {
+      margin-top: 55px;
+      text-align: right;
+      font-style: italic;
+      color: #e6d4a6;
+    }
+
+    /* Moon */
+    .moon {
+      position: fixed;
+      top: 80px;
+      right: 80px;
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #fff, #ddd, #aaa);
+      box-shadow: 0 0 40px rgba(255,255,255,0.8);
+      animation: moonGlow 6s infinite alternate;
+    }
+
+    @keyframes moonGlow {
+      from { box-shadow: 0 0 30px rgba(255,255,255,0.6); }
+      to { box-shadow: 0 0 60px rgba(255,255,255,1); }
+    }
+
+    /* Fireworks */
+    .firework {
+      position: fixed;
+      width: 6px;
+      height: 6px;
+      background: gold;
+      border-radius: 50%;
+      animation: explode 1.5s forwards;
+    }
+
+    @keyframes explode {
+      to {
+        transform: translate(var(--x), var(--y)) scale(0);
+        opacity: 0;
+      }
+    }
+
+    /* Sorting hat */
+    .hat {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0,0,0,0.75);
+      border: 1px solid #ffd27d;
+      padding: 14px 24px;
+      border-radius: 25px;
+      cursor: pointer;
+      color: #ffd27d;
+      z-index: 1500;
+    }
+
+    /* Candles */
+    .candle {
+      position: fixed;
+      width: 10px;
+      height: 60px;
+      background: linear-gradient(#fff7cc, #e0c37a);
+      border-radius: 5px;
+      animation: candleFloat 14s infinite ease-in-out;
+      box-shadow: 0 0 20px rgba(255,200,80,0.9);
+    }
+
+    .candle::before {
+      content: '';
+      position: absolute;
+      top: -16px;
+      left: 50%;
+      width: 14px;
+      height: 16px;
+      background: radial-gradient(circle, #ffd27d, orange, transparent);
+      transform: translateX(-50%);
+      animation: flame 0.8s infinite alternate;
+    }
+
+    @keyframes candleFloat {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-70px); }
+      100% { transform: translateY(0); }
+    }
+
+    @keyframes flame { from {opacity:0.6;} to {opacity:1;} }
+
+    /* Music button */
+    .music-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: rgba(0,0,0,0.7);
+      border: 1px solid #ffd27d;
+      color: #ffd27d;
+      padding: 12px 20px;
+      border-radius: 24px;
+      cursor: pointer;
+      z-index: 1600;
+    }
+
+    /* Stickers */
+    .sticker {
+      position: fixed;
+      width: 110px;
+      animation: stickerFloat 6s infinite ease-in-out;
+      z-index: 1200;
+      pointer-events: none;
+      filter: drop-shadow(0 0 10px rgba(255,215,120,0.6));
+    }
+
+    .harry { top: 120px; left: 40px; }
+    .hermione { top: 140px; right: 50px; animation-delay: 1s; }
+    .ron { bottom: 120px; left: 60px; animation-delay: 2s; }
+    .dobby { bottom: 100px; right: 70px; animation-delay: 3s; }
+
+    @keyframes stickerFloat {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+      100% { transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      .sticker { width: 80px; }
+      .harry { top: 80px; left: 10px; }
+      .hermione { top: 80px; right: 10px; }
+      .ron { bottom: 60px; left: 10px; }
+      .dobby { bottom: 60px; right: 10px; }
+    }
+      h1 { font-size: 2.6rem; }
+    
+  </style>
+</head>
+<body>
+
+  <!-- Harry Potter Stickers -->
+  <img class="sticker harry" src="harrypotter.png" alt="Harry Potter">
+  <img class="sticker hermione" src="hogwarts.png" alt="Hermione">
+  <img class="sticker ron" src="picture3.png" alt="Ron">
+  <img class="sticker dobby" src="Picture4.png" alt="Dobby">
+
+
+  <div class="wand" id="wand"></div>
+  <div class="moon"></div>
+  <button class="music-btn" id="musicBtn">🎵 Play Magic Music</button>
+  <div class="hat" onclick="sortHouse()">🎩 Sorting Hat</div>
+
+  <div class="overlay">
+    <div class="scroll">
+      <div class="card">
+        <h1 class="gold-name">Happy Birthday <span>Harshana</span> ✨</h1>
+        <p id="message"></p>
+        <div class="signature">— signing off your only friend<br>— Harii</div>
+      </div>
+    </div>
+  </div>
+
+  <audio id="music" loop preload="auto">
+  <source src="harry_potter_theme.mp3" type="audio/mpeg">
+  </audio>
+
+
+  <script>
+    /* Wand cursor */
+    const wand = document.getElementById('wand');
+    document.addEventListener('mousemove', e => {
+      wand.style.left = e.pageX + 'px';
+      wand.style.top = e.pageY + 'px';
+    });
+
+    /* Message */
+    const text = `I know you have no friends, you should be really happy and grateful,
+As you have a friend like me and I wanna wish you a happy birthday.
+
+I am really sad I couldn’t be there for you in this moment but I want you to have fun and enjoy every moment of your life and live life carefree and happily and be a bad bitch.
+
+I want to say you are as beautiful as the moon in your birthday dress (really Yeppuda).
+
+Make a plan — let’s go on an international trip somewhere like Japan, Korea, Vietnam or Bali.
+
+Come to Melbourne when you get a chance. I’ll show you around the whole city, buy you alcohol in a nice club, and teach you poker and blackjack.
+
+If you’re feeling sad or lonely, I’m just a call away.
+
+We will be successful in the future. Let’s go to a nice European country and taste expensive wines.
+
+Again, wish you a beautiful Happy Birthday ✨`;
+
+    let i = 0;
+    const msg = document.getElementById('message');
+    (function type(){ if(i<text.length){ msg.textContent+=text.charAt(i++); setTimeout(type,30);} })();
+
+    /* Candles */
+    for(let i=0;i<18;i++){
+      const c=document.createElement('div'); c.className='candle';
+      c.style.left=Math.random()*100+'%'; c.style.top=Math.random()*60+'%';
+      document.body.appendChild(c);
+    }
+
+    /* Fireworks on click */
+    document.addEventListener('click', e => {
+      const f=document.createElement('div'); f.className='firework';
+      f.style.left=e.pageX+'px'; f.style.top=e.pageY+'px';
+      f.style.setProperty('--x',(Math.random()*200-100)+'px');
+      f.style.setProperty('--y',(Math.random()*-200)+'px');
+      document.body.appendChild(f);
+      setTimeout(()=>f.remove(),1500);
+    });
+
+    /* Sorting Hat */
+    function sortHouse(){
+      const houses=['Gryffindor 🦁','Slytherin 🐍','Ravenclaw 🦅','Hufflepuff 🦡'];
+      alert('The Sorting Hat says... '+houses[Math.floor(Math.random()*houses.length)]+'!');
+    }
+
+    /* Music */
+    const music=document.getElementById('music');
+    const btn=document.getElementById('musicBtn');
+    btn.onclick=()=>{ if(music.paused){ music.play(); btn.textContent='⏸ Pause Music'; } else { music.pause(); btn.textContent='🎵 Play Magic Music'; }};
+  </script>
+</body>
+</html>
+
